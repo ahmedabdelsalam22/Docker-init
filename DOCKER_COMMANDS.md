@@ -28,8 +28,8 @@ Docker Compose version v2.29.7
 ## 1. Get the project
 
 ```bash
-git clone https://github.com/ahmedabdelsalam22/docker-dotnet-demo.git
-cd docker-dotnet-demo
+git clone https://github.com/ahmedabdelsalam22/Docker-init.git
+cd Docker-init
 ```
 
 ---
